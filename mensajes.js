@@ -29,7 +29,7 @@ const MENSAJES = {
   // Foto que cuelga del árbol. Pon las imágenes en la carpeta "fotos"
   // con estos nombres. Las que no existan simplemente no salen.
   fotos: [
-    { archivo: "fotos/foto1.jpg", texto: "Un recuerdo juntos 🫶🏻" }
+    { archivo: "foto1.jpg", texto: "Un recuerdo juntos 🫶🏻" }
   ],
 
   // Corazón que cuelga del árbol: salen de una en una,
@@ -108,7 +108,7 @@ const MENSAJES = {
   // Tocadiscos de la campana. Los archivos van en esta carpeta.
   // "mensaje" es lo que sale cuando ella pone esa canción.
   // Dibujos: brillo, corazon, limon, estrella, corona, nieve
-  carpetaCanciones: "CANCIONES PARA CARTA NAVIDAD",
+  carpetaCanciones: ".",
   canciones: [
     { archivo: "Perfecta.mp3",
       titulo: "Perfecta", artista: "", color: "#c8202f", dibujo: "brillo",
